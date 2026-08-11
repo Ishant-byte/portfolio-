@@ -11,23 +11,6 @@ Skills: Proficiency in penetration testing, network security, web security, and 
 Projects: Key projects with details on vulnerability assessments and web security setups.
 Contact: Contact information and a form to send messages via email.
 
-**Setup**
-
-Clone the Repository  
-git clone https://github.com/Ishant-byte/portfolio.git
-
-
-Open the ProjectNavigate to the project directory and open index.html in a web browser:
-cd portfolio
-open index.html
-
-
-DependenciesThe site uses external resources:
-
-Tailwind CSS (via CDN)
-Google Fonts (IBM Plex Mono, Courier Prime)No additional installation is required.
-
-
 
 **Features**
 
