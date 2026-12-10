@@ -34,6 +34,6 @@ js/script.js: JavaScript for interactivity and animations.
 **Contact**
 
 Email: @gmail.com
-LinkedIn: linkedin.com/in/ishantrokkacyber
+LinkedIn: (https://www.linkedin.com/in/ishant-rokka-a16a03428/)
 GitHub: github.com/Ishant-byte
 
